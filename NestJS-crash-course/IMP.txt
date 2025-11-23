@@ -1,0 +1,40 @@
+1. In Service we write the business logic
+2. In Controller we handle the incoming requests and return responses to the client
+3. In Module we organize the application structure by grouping related components together
+
+4. When we want to use a module’s service or provider inside another module, we must explicitly export that provider from the original module. And when we want to use it, we import the entire module (not the provider) into the new module. (check auth and user module files), modules are isolated in NestJS
+
+5. A DTO (Data Transfer Object) in NestJS is a simple TypeScript class used to define the shape and validation of data coming into your application—usually through HTTP requests.
+    i. Defines what fields the request should contain
+    ii. Ensures type safety
+    iii. Helps validate data using class-validator
+    iv. Prevents unwanted or harmful data from entering your app
+    v. Used mainly in Controllers for request bodies, params, and queries
+
+    
+6. https://docs.nestjs.com/techniques/configuration
+    https://docs.nestjs.com/security/authentication
+    https://docs.nestjs.com/security/authentication#jwt-token
+    https://docs.nestjs.com/security/authorization
+    https://docs.nestjs.com/security/authorization#basic-rbac-implementation
+    https://docs.nestjs.com/techniques/mongodb
+    https://docs.nestjs.com/exception-filters#built-in-http-exceptions
+    https://docs.nestjs.com/security/authentication#implementing-the-authentication-guard
+    https://docs.nestjs.com/techniques/serialization
+    https://docs.nestjs.com/techniques/queues
+    https://docs.nestjs.com/techniques/file-upload
+    https://docs.nestjs.com/techniques/http-module
+    https://docs.nestjs.com/techniques/server-sent-events
+    https://docs.nestjs.com/techniques/caching
+    https://docs.nestjs.com/techniques/validation
+    https://docs.nestjs.com/security/rate-limiting
+    https://docs.nestjs.com/security/csrf
+    https://docs.nestjs.com/security/cors
+    https://docs.nestjs.com/security/helmet
+    https://docs.nestjs.com/security/encryption-and-hashing
+    https://docs.nestjs.com/recipes/prisma
+    https://docs.nestjs.com/recipes/prisma#set-the-database-connection
+    
+7. Commands
+    i. nest g resource course
+    ii. nest --help
