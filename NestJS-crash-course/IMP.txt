@@ -34,6 +34,8 @@
     https://docs.nestjs.com/security/encryption-and-hashing
     https://docs.nestjs.com/recipes/prisma
     https://docs.nestjs.com/recipes/prisma#set-the-database-connection
+    https://docs.nestjs.com/openapi/introduction
+    https://docs.nestjs.com/openapi/cli-plugin
     
 7. Commands
     i. nest g resource course
